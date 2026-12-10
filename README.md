@@ -25,7 +25,7 @@ The inserted elements update with changes to the original design
 Select the objects to modify then specify the distance or angle. Use set pivot to reposition the manipulator
 
 ## PROCEDURE:
-1. Creating the base plate
+a. Creating the base plate
 1. Open Autodesk Fusion 360 and create a new design.
 2. Select the XY plane and click on Create Sketch.
 3. Draw the required base plate profile using the Line and Rectangle tools.
@@ -36,7 +36,7 @@ Select the objects to modify then specify the distance or angle. Use set pivot t
 8. Add holes at the required positions using the Circle tool and Extrude Cut.
 9. Finish the base plate and save it as a separate component.
     
-2. Creating the gear-shaped rotating links
+b. Creating the gear-shaped rotating links
    
 1. Create a new component for the first rotating link.
 2. Select the top face or XY plane and create a sketch.
@@ -48,7 +48,7 @@ Select the objects to modify then specify the distance or angle. Use set pivot t
 8. Finish the sketch and use Extrude to provide thickness.
 9. Repeat the same procedure to create the second gear-shaped rotating link.
     
-3. Creating the connecting rods
+c. Creating the connecting rods
 
 1. Create a new component and select the XY plane.
 2. Start a sketch and draw a long, narrow rectangular profile.
@@ -58,7 +58,7 @@ Select the objects to modify then specify the distance or angle. Use set pivot t
 6. Repeat the procedure to create the remaining connecting rods.
 7. Save each rod as a separate component.
    
-4. Creating the long operating arms
+d. Creating the long operating arms
    
 1. Create a new component for the operating arm.
 2. Select the XY plane and start a sketch.
@@ -69,7 +69,7 @@ Select the objects to modify then specify the distance or angle. Use set pivot t
 7. Finish the sketch and extrude it to the required thickness.
 8. Repeat the process to create the second operating arm.
    
-5. Creating the pivot pins and joints
+e. Creating the pivot pins and joints
   
 1. Create a new component for the pivot pins.
 2. Start a sketch on the XY plane.
@@ -78,7 +78,7 @@ Select the objects to modify then specify the distance or angle. Use set pivot t
 5. Create separate pins for the connecting rod and operating arm connection points.
 6. Use the Fillet tool to smooth sharp edges if required.
   
-6. Assembling all the components
+f. Assembling all the components
 
 1. Open the assembly design in Fusion 360.
 2. Insert all the previously created components into the design.
@@ -90,7 +90,7 @@ Select the objects to modify then specify the distance or angle. Use set pivot t
 8. Align all the holes and pivot points carefully.
 9. Check that the components are properly positioned without unwanted interference.
     
-7. Applying joints to the assembly
+g. Applying joints to the assembly
    
 Joints are important because they control the movement of the individual components.
 1. Select Solid → Assemble → As-Built Joint.
@@ -103,7 +103,7 @@ Joints are important because they control the movement of the individual compone
 8. Use Rigid Joints for components that must remain fixed together.
 9. Check the joint positions and correct their alignment if necessary.
 
-8. Applying gear relationships
+h. Applying gear relationships
    
 1. Identify the two meshing gear portions.
 2. Check whether their teeth are properly aligned.
@@ -114,7 +114,7 @@ Joints are important because they control the movement of the individual compone
 7. Confirm the relationship and test the gear movement.
 This step is applicable if the two gear portions are intended to rotate together through meshing teeth.
 
-9. Testing the movement of the mechanism
+i. Testing the movement of the mechanism
     
 1. Open the Browser and expand the Joints folder.
 2. Right-click the required Revolute Joint.
@@ -127,7 +127,7 @@ This step is applicable if the two gear portions are intended to rotate together
 Autodesk provides the Drive Joints feature to test component motion in an assembly. 
 Autodesk Help+1
 
-10. Applying appearance and finishing
+j. Applying appearance and finishing
 1. Select the base plate and open the Appearance tool.
 2. Apply a dark blue colour to the base plate.
 3. Apply a golden yellow colour to the rotating links.
